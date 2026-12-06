@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Resume Builder Pro",
+    "description": "Create professional and ATS-friendly resumes with customizable templates.",
+    "price": 12,
+    "period": "monthly",
+    "tag": "Most Popular",
+    "tagType": "popular",
+    "features": [
+      "100+ professional templates",
+      "ATS optimization",
+      "Export to PDF",
+      "Unlimited resumes"
+    ],
+    "icon": "/icons/file.svg"
+  },
+  {
+    "id": 2,
+    "name": "AI Content Writer",
+    "description": "Generate high-quality content for blogs, emails, and social media using AI.",
+    "price": 18,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "AI-powered writing",
+      "50+ content formats",
+      "Grammar correction",
+      "Multiple tone options"
+    ],
+    "icon": "/icons/bot.svg"
+  },
+  {
+    "id": 3,
+    "name": "Image Background Remover",
+    "description": "Remove image backgrounds instantly and download transparent images.",
+    "price": 5,
+    "period": "one-time",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "Automatic background removal",
+      "HD image export",
+      "Transparent PNG output",
+      "No watermark"
+    ],
+    "icon": "/icons/image.svg"
+  },
+  {
+    "id": 4,
+    "name": "SEO Toolkit",
+    "description": "Improve website visibility with keyword research and SEO analysis tools.",
+    "price": 99,
+    "period": "yearly",
+    "tag": "Recommended",
+    "tagType": "recommended",
+    "features": [
+      "Keyword research",
+      "Competitor analysis",
+      "SEO audit reports",
+      "Search ranking tracker"
+    ],
+    "icon": "/icons/seo.svg"
+  },
+  {
+    "id": 5,
+    "name": "Invoice Generator",
+    "description": "Create and download professional invoices for your business.",
+    "price": 8,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "Custom invoice templates",
+      "Automatic tax calculation",
+      "PDF invoice download",
+      "Payment tracking"
+    ],
+    "icon": "/icons/receipt.svg"
+  },
+  {
+    "id": 6,
+    "name": "Social Media Scheduler",
+    "description": "Plan and manage social media posts across multiple platforms.",
+    "price": 15,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "Schedule unlimited posts",
+      "Multiple social accounts",
+      "Content calendar",
+      "Engagement analytics"
+    ],
+    "icon": "/icons/calendar.svg"
+  },
+  {
+    "id": 7,
+    "name": "QR Code Generator",
+    "description": "Create customizable QR codes for websites, products, and campaigns.",
+    "price": 25,
+    "period": "one-time",
+    "tag": "Best Value",
+    "tagType": "best-value",
+    "features": [
+      "Unlimited QR codes",
+      "Custom colors and logos",
+      "High-resolution download",
+      "QR scan analytics"
+    ],
+    "icon": "/icons/qr.svg"
+  },
+  {
+    "id": 8,
+    "name": "Website Analytics Pro",
+    "description": "Monitor website visitors and understand user behavior with clear reports.",
+    "price": 120,
+    "period": "yearly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "Real-time visitor tracking",
+      "Traffic source reports",
+      "Conversion tracking",
+      "Monthly performance reports"
+    ],
+    "icon": "/icons/chart.svg"
+  }
+]
