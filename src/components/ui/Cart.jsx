@@ -28,7 +28,7 @@ const Cart = ({ product, setCart, cart, setSelectedProducts, selectedProducts, s
             <div key={product.id} className="w-full h-full card border border-[#F2F2F2] relative bg-base-100 shadow-sm rounded-2xl">
                 <div className="card-body">
                     <div className="flex flex-col justify-between">
-                        <img className='w-min h-min mb-4' src={product.icon} alt="" />
+                        <img className='w-min h-min mb-4' src={import.meta.env.BASE_URL + product.icon.replace(/^\//, "")} alt="" />
                         {
                             product.tag ? (
                                 <div className={`badge absolute rounded-full right-2 top-2 ${badgeStyles[product.tag] ?? "badge-neutral"}`}>

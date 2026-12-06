@@ -32,7 +32,7 @@ const SelectedProducts = ({ selectedProducts, setSelectedProducts, cart, setCart
                     <div>
                         {selectedProducts.map((product) => (
                             <div key={product.id} className='bg-[#F9FAFC] flex flex-row gap-4 p-5 rounded-2xl mt-6'>
-                                <img className='w-min h-min' src={product.icon} alt="" />
+                                <img className='w-min h-min' src={import.meta.env.BASE_URL + product.icon.replace(/^\//, "")} alt="" />
                                 <div className='w-full'>
                                     <h3 className='text-[#101727] font-semibold text-[20px]'>{product.name}</h3>
                                     <p className='text-[#627382] text-[16px]'>{product.description}</p>
