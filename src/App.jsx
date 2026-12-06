@@ -14,7 +14,7 @@ import { ToastContainer, toast } from 'react-toastify';
 // load data from api
 
 const fetchProduct = async () => {
-  const res = await fetch('/data.json');
+  const res = await fetch(`${import.meta.env.BASE_URL}data.json`);
   return res.json();
 }
 
