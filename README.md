@@ -1,16 +1,42 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 🛠️ DigiTools
 
-Currently, two official plugins are available:
+**Premium digital tools, one click away.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[🌐 Live Site](https://sakira1245.github.io/Digitools/) · [📂 GitHub Repo](https://github.com/Sakira1245/Digitools)
 
-## React Compiler
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 📖 Description
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+DigiTools is a responsive digital tools buying website built with React. Users can browse a collection of premium tools, add them to a cart, remove items, and check out, with instant toast notifications for every action.
+
+---
+
+## 🧰 Technologies Used
+
+- ⚛️ **React.js**
+- 🎨 **Tailwind CSS**
+- 🌼 **DaisyUI**
+- 🟨 **JavaScript (ES6+)**
+- 🔔 **React-Toastify**
+- 📦 **JSON** (product data)
+
+---
+
+## ✨ Features
+
+- 🛒 **Smart Cart System**: Add products with "Buy Now", see the live cart count in the navbar, remove items, view the total, and clear the cart with "Proceed to Checkout".
+- 🔄 **Product / Cart Toggle**: Switch between the products grid and the cart with a centered toggle. Products show by default, and the cart shows an empty message until items are added.
+- 🔔 **Toast Notifications**: React-Toastify alerts for adding to cart, removing items, and completing checkout.
+
+---
+
+<div align="center">
+
+Made with ❤️ by [Sakira](https://github.com/Sakira1245)
+
+</div>
